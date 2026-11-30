@@ -47,3 +47,4 @@ de `og:url`, `og:image` e do JSON-LD em `index.html`.
 - Antes de enviar fotos novas, reduza-as para no máximo ~1200 px de largura e comprima
   (ex.: [squoosh.app](https://squoosh.app)). Fotos de celular sem compressão são o que mais pesa no Lighthouse.
 - Todas as imagens (menos a do topo) usam `loading="lazy"`.
+site no ar

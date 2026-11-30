@@ -57,8 +57,8 @@ export default function Resultados() {
                     src={r.src}
                     alt={r.alt}
                     width={480}
-                    height={600}
-                    className="aspect-[4/5] w-full object-cover object-center transition duration-500 group-hover:scale-[1.03]"
+                    height={853}
+                    className="aspect-[9/16] w-full object-cover object-center transition duration-500 group-hover:scale-[1.03]"
                   />
                   <span className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-grafite opacity-0 shadow transition group-hover:opacity-100 group-focus-visible:opacity-100">
                     <IconeExpandir className="h-4 w-4" />
@@ -66,7 +66,7 @@ export default function Resultados() {
                 </button>
               ) : (
                 <div className="relative">
-                  <ComparadorAntesDepois antes={r.antes} depois={r.depois} titulo={r.titulo} className="aspect-[4/5] w-full" />
+                  <ComparadorAntesDepois antes={r.antes} depois={r.depois} titulo={r.titulo} className="aspect-[3/4] w-full" />
                   <button
                     type="button"
                     onClick={() => setAberto(i)}
@@ -173,7 +173,7 @@ function Lightbox({
               antes={item.antes}
               depois={item.depois}
               titulo={item.titulo}
-              className="aspect-[4/5] max-h-[75vh] w-full"
+              className="aspect-[3/4] max-h-[75vh] w-full"
             />
           )}
         </div>

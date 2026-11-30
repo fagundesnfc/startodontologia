@@ -55,8 +55,8 @@ export default function Hero() {
               loading="eager"
               fetchPriority="high"
               width={720}
-              height={900}
-              className="aspect-[4/5] w-full rounded-[1.6rem] object-cover object-center"
+              height={720}
+              className="aspect-square w-full rounded-[1.6rem] object-cover object-center"
             />
           </div>
           <div className="absolute -bottom-5 left-4 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-soft sm:-left-6">
