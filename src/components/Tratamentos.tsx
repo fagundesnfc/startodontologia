@@ -1,0 +1,53 @@
+import { clinica, tratamentos } from '../data/clinica'
+import { IconeDeTratamento, IconeWhatsApp } from './Icones'
+import Imagem from './Imagem'
+import Reveal from './Reveal'
+
+export default function Tratamentos() {
+  return (
+    <section id="tratamentos" className="section">
+      <div className="container-site">
+        <Reveal className="mx-auto max-w-2xl text-center">
+          <span className="eyebrow">Tratamentos</span>
+          <h2 className="titulo">Cuidado completo para o seu sorriso</h2>
+          <p className="mt-4 text-grafite-700">
+            Do clareamento à reabilitação com próteses, cada tratamento é planejado depois de uma avaliação
+            cuidadosa e explicado de forma simples.
+          </p>
+        </Reveal>
+
+        <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {tratamentos.map((t, i) => (
+            <Reveal as="li" key={t.nome} delay={(i % 3) * 80} className="card group flex flex-col p-6 transition hover:-translate-y-1 hover:shadow-soft">
+              <div className="flex items-start gap-4">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-petroleo-light text-petroleo transition group-hover:bg-petroleo group-hover:text-white">
+                  <IconeDeTratamento tipo={t.icone} className="h-6 w-6" />
+                </span>
+                <div>
+                  <h3 className="font-display text-lg font-semibold leading-snug">{t.nome}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-grafite-700">{t.descricao}</p>
+                </div>
+              </div>
+              {t.imagem && (
+                <Imagem
+                  src={t.imagem.src}
+                  alt={t.imagem.alt}
+                  width={480}
+                  height={300}
+                  className="mt-5 aspect-[16/10] w-full rounded-2xl object-cover object-center"
+                />
+              )}
+            </Reveal>
+          ))}
+        </ul>
+
+        <div className="mt-12 text-center">
+          <a href={clinica.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-whatsapp">
+            <IconeWhatsApp className="h-5 w-5" />
+            Tirar dúvidas pelo WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  )
+}
