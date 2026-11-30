@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-offwhite font-sans text-grafite antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-petroleo ring-offset-2 ring-offset-offwhite;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+  .section {
+    @apply py-16 sm:py-24;
+  }
+  .eyebrow {
+    @apply mb-3 inline-block text-xs font-semibold uppercase tracking-[0.18em] text-petroleo;
+  }
+  .titulo {
+    @apply text-3xl font-semibold leading-tight text-grafite sm:text-4xl;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-200 sm:text-base;
+  }
+  .btn-whatsapp {
+    @apply btn bg-whatsapp text-grafite shadow-soft hover:-translate-y-0.5 hover:bg-whatsapp-dark;
+  }
+  .btn-primario {
+    @apply btn bg-petroleo text-white shadow-soft hover:-translate-y-0.5 hover:bg-petroleo-dark;
+  }
+  .btn-secundario {
+    @apply btn border border-grafite/15 bg-white text-grafite hover:border-petroleo hover:text-petroleo;
+  }
+  .card {
+    @apply rounded-3xl bg-white shadow-card;
+  }
+}
+
+/* Animação de entrada ao rolar */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
