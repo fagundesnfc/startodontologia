@@ -23,12 +23,12 @@ export default function Resultados() {
           <span className="eyebrow">Antes e depois</span>
           <h2 className="titulo">Resultados reais de pacientes da Start</h2>
           <p className="mt-4 text-grafite-700">
-            Toque em uma foto para ampliar. Nos casos com slider, arraste para comparar o antes e o depois.
+            Toque em uma foto para ampliar.
           </p>
         </Reveal>
 
         <div role="group" aria-label="Filtrar resultados por categoria" className="mt-10 flex flex-wrap justify-center gap-2">
-          {(['Todos', ...categoriasResultado] as Filtro[]).map((c) => (
+          {(['Todos', ...categoriasResultado.filter((c) => resultados.some((r) => r.categoria === c))] as Filtro[]).map((c) => (
             <button
               key={c}
               type="button"
