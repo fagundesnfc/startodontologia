@@ -9,15 +9,15 @@ export default function Sobre() {
   return (
     <section id="sobre" className="section bg-white">
       <div className="container-site grid items-center gap-12 lg:grid-cols-2">
-        <Reveal className="relative mx-auto w-full max-w-xs">
+        <Reveal className="relative mx-auto w-full max-w-sm">
           <div aria-hidden className="absolute -left-4 -top-4 h-full w-full rounded-[2rem] bg-petroleo-light" />
-          {/* Foto em public/images/dra-debora.jpg (quadrada) */}
+          {/* Foto em public/images/dra-debora.jpg (800x1000, vertical 4:5) */}
           <Imagem
             src={img('dra-debora.jpg')}
             alt="Foto da Dra. Débora Santos, cirurgiã-dentista da Start Clínica Odontológica"
-            width={320}
-            height={320}
-            className="relative aspect-square w-full rounded-[2rem] object-cover object-center shadow-soft"
+            width={800}
+            height={1000}
+            className="relative aspect-[4/5] w-full rounded-[2rem] object-cover object-center shadow-soft"
           />
         </Reveal>
 
