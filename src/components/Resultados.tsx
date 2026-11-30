@@ -23,7 +23,7 @@ export default function Resultados() {
           <span className="eyebrow">Antes e depois</span>
           <h2 className="titulo">Resultados reais de pacientes da Start</h2>
           <p className="mt-4 text-grafite-700">
-            Toque em uma foto para ampliar.
+            Toque em uma foto para ampliar. Nos casos com slider, arraste para comparar o antes e o depois.
           </p>
         </Reveal>
 
