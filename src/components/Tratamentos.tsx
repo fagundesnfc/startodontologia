@@ -18,8 +18,17 @@ export default function Tratamentos() {
 
         <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {tratamentos.map((t, i) => (
-            <Reveal as="li" key={t.nome} delay={(i % 3) * 80} className="card group flex flex-col p-6 transition hover:-translate-y-1 hover:shadow-soft">
-              <div className="flex items-start gap-4">
+            <Reveal as="li" key={t.nome} delay={(i % 3) * 80} className="card group flex flex-col overflow-hidden transition hover:-translate-y-1 hover:shadow-soft">
+              <div className="overflow-hidden">
+                <Imagem
+                  src={t.imagem.src}
+                  alt={t.imagem.alt}
+                  width={480}
+                  height={360}
+                  className="aspect-[4/3] w-full object-cover object-center transition duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+              <div className="flex flex-1 items-start gap-4 p-6">
                 <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-petroleo-light text-petroleo transition group-hover:bg-petroleo group-hover:text-white">
                   <IconeDeTratamento tipo={t.icone} className="h-6 w-6" />
                 </span>
@@ -28,15 +37,6 @@ export default function Tratamentos() {
                   <p className="mt-2 text-sm leading-relaxed text-grafite-700">{t.descricao}</p>
                 </div>
               </div>
-              {t.imagem && (
-                <Imagem
-                  src={t.imagem.src}
-                  alt={t.imagem.alt}
-                  width={480}
-                  height={600}
-                  className="mt-5 aspect-[4/5] w-full rounded-2xl object-cover object-center"
-                />
-              )}
             </Reveal>
           ))}
         </ul>

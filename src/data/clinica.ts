@@ -99,7 +99,7 @@ export type Tratamento = {
   nome: string
   descricao: string
   icone: IconeTratamento
-  imagem?: { src: string; alt: string }
+  imagem: { src: string; alt: string }
 }
 
 export const tratamentos: Tratamento[] = [
@@ -108,6 +108,10 @@ export const tratamentos: Tratamento[] = [
     descricao:
       'Dentes mais brancos em poucas sessões, com gel profissional aplicado e acompanhado pela dentista.',
     icone: 'sparkle',
+    imagem: {
+      src: img('clareamento-consultorio-antes-depois.jpg'),
+      alt: 'Antes e depois de clareamento de consultório',
+    },
   },
   {
     nome: 'Clareamento caseiro',
@@ -124,48 +128,80 @@ export const tratamentos: Tratamento[] = [
     descricao:
       'Repõe dentes perdidos ou muito desgastados com aparência natural e firmeza para mastigar.',
     icone: 'coroa',
+    imagem: {
+      src: img('protese-fixa-antes-depois.webp'),
+      alt: 'Antes e depois de prótese fixa',
+    },
   },
   {
     nome: 'Prótese adesiva fixa',
     descricao:
       'Solução fixa e conservadora para substituir um dente, colada aos dentes vizinhos sem grandes desgastes.',
     icone: 'ponte',
+    imagem: {
+      src: img('protese-adesiva-fixa-depois.webp'),
+      alt: 'Dente reposto com prótese adesiva fixa',
+    },
   },
   {
     nome: 'Prótese removível provisória',
     descricao:
       'Devolve o sorriso rapidamente enquanto o tratamento definitivo é planejado.',
     icone: 'removivel',
+    imagem: {
+      src: img('protese-removivel-provisoria-depois.webp'),
+      alt: 'Sorriso com prótese removível provisória',
+    },
   },
   {
     nome: 'Remoção de facetas em resina',
     descricao:
       'Retirada segura de facetas antigas ou manchadas, preservando ao máximo o dente natural.',
     icone: 'faceta',
+    imagem: {
+      src: img('remocao-facetas-resina.jpg'),
+      alt: 'Antes e depois da remoção de facetas em resina',
+    },
   },
   {
     nome: 'Restauração',
     descricao:
       'Trata cáries e pequenas fraturas devolvendo forma, função e a cor do seu dente.',
     icone: 'restauracao',
+    imagem: {
+      src: img('restauracao-antes-depois.webp'),
+      alt: 'Antes e depois de restauração',
+    },
   },
   {
     nome: 'Reconstrução em resina com núcleo',
     descricao:
       'Reconstrói dentes muito destruídos usando um núcleo de reforço e resina na cor natural.',
     icone: 'nucleo',
+    imagem: {
+      src: img('reconstrucao-resina-nucleo.webp'),
+      alt: 'Antes e depois de reconstrução em resina com núcleo',
+    },
   },
   {
     nome: 'Limpeza completa',
     descricao:
       'Remove tártaro e manchas, previne problemas de gengiva e deixa o hálito mais fresco.',
     icone: 'limpeza',
+    imagem: {
+      src: img('limpeza-antes-depois.webp'),
+      alt: 'Antes e depois de limpeza completa',
+    },
   },
   {
     nome: 'Aparelho ortopédico personalizado (infantil)',
     descricao:
       'Corrige o crescimento da arcada da criança com um aparelho no tema que ela mesma escolhe.',
     icone: 'aparelho',
+    imagem: {
+      src: img('aparelho-personalizado-odontopediatria.webp'),
+      alt: 'Aparelho ortopédico infantil personalizado',
+    },
   },
 ]
 
