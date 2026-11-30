@@ -33,8 +33,8 @@ export default function Tratamentos() {
                   src={t.imagem.src}
                   alt={t.imagem.alt}
                   width={480}
-                  height={300}
-                  className="mt-5 aspect-[16/10] w-full rounded-2xl object-cover object-center"
+                  height={600}
+                  className="mt-5 aspect-[4/5] w-full rounded-2xl object-cover object-center"
                 />
               )}
             </Reveal>
