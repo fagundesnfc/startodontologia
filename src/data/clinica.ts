@@ -133,76 +133,6 @@ export const tratamentos: Tratamento[] = [
       alt: 'Antes e depois de prótese fixa',
     },
   },
-  {
-    nome: 'Prótese adesiva fixa',
-    descricao:
-      'Solução fixa e conservadora para substituir um dente, colada aos dentes vizinhos sem grandes desgastes.',
-    icone: 'ponte',
-    imagem: {
-      src: img('protese-adesiva-fixa-depois.webp'),
-      alt: 'Dente reposto com prótese adesiva fixa',
-    },
-  },
-  {
-    nome: 'Prótese removível provisória',
-    descricao:
-      'Devolve o sorriso rapidamente enquanto o tratamento definitivo é planejado.',
-    icone: 'removivel',
-    imagem: {
-      src: img('protese-removivel-provisoria-depois.webp'),
-      alt: 'Sorriso com prótese removível provisória',
-    },
-  },
-  {
-    nome: 'Remoção de facetas em resina',
-    descricao:
-      'Retirada segura de facetas antigas ou manchadas, preservando ao máximo o dente natural.',
-    icone: 'faceta',
-    imagem: {
-      src: img('remocao-facetas-resina.jpg'),
-      alt: 'Antes e depois da remoção de facetas em resina',
-    },
-  },
-  {
-    nome: 'Restauração',
-    descricao:
-      'Trata cáries e pequenas fraturas devolvendo forma, função e a cor do seu dente.',
-    icone: 'restauracao',
-    imagem: {
-      src: img('restauracao-antes-depois.webp'),
-      alt: 'Antes e depois de restauração',
-    },
-  },
-  {
-    nome: 'Reconstrução em resina com núcleo',
-    descricao:
-      'Reconstrói dentes muito destruídos usando um núcleo de reforço e resina na cor natural.',
-    icone: 'nucleo',
-    imagem: {
-      src: img('reconstrucao-resina-nucleo.webp'),
-      alt: 'Antes e depois de reconstrução em resina com núcleo',
-    },
-  },
-  {
-    nome: 'Limpeza completa',
-    descricao:
-      'Remove tártaro e manchas, previne problemas de gengiva e deixa o hálito mais fresco.',
-    icone: 'limpeza',
-    imagem: {
-      src: img('limpeza-antes-depois.webp'),
-      alt: 'Antes e depois de limpeza completa',
-    },
-  },
-  {
-    nome: 'Aparelho ortopédico personalizado (infantil)',
-    descricao:
-      'Corrige o crescimento da arcada da criança com um aparelho no tema que ela mesma escolhe.',
-    icone: 'aparelho',
-    imagem: {
-      src: img('aparelho-personalizado-odontopediatria.webp'),
-      alt: 'Aparelho ortopédico infantil personalizado',
-    },
-  },
 ]
 
 export type CategoriaResultado =
@@ -257,6 +187,67 @@ export const resultados: Resultado[] = [
     categoria: 'Próteses',
     src: img('protese-fixa-antes-depois.webp'),
     alt: 'Antes e depois de prótese fixa na região frontal do sorriso',
+  },
+  {
+    tipo: 'foto',
+    titulo: 'Prótese fixa (vista lateral)',
+    categoria: 'Próteses',
+    src: img('protese-fixa-lateral-antes-depois.webp'),
+    alt: 'Antes e depois de prótese fixa em vista lateral',
+  },
+  {
+    tipo: 'comparacao',
+    titulo: 'Prótese adesiva fixa',
+    categoria: 'Próteses',
+    antes: {
+      src: img('protese-adesiva-fixa-antes.webp'),
+      alt: 'Antes da prótese adesiva fixa: espaço de dente ausente',
+    },
+    depois: {
+      src: img('protese-adesiva-fixa-depois.webp'),
+      alt: 'Depois da prótese adesiva fixa: dente reposto com aparência natural',
+    },
+  },
+  {
+    tipo: 'comparacao',
+    titulo: 'Prótese removível provisória',
+    categoria: 'Próteses',
+    antes: {
+      src: img('protese-removivel-provisoria-antes.webp'),
+      alt: 'Antes da prótese removível provisória: ausência de dentes',
+    },
+    depois: {
+      src: img('protese-removivel-provisoria-depois.webp'),
+      alt: 'Depois da prótese removível provisória: sorriso completo',
+    },
+  },
+  {
+    tipo: 'foto',
+    titulo: 'Remoção de facetas em resina',
+    categoria: 'Estética',
+    src: img('remocao-facetas-resina.jpg'),
+    alt: 'Antes e depois da remoção de facetas em resina antigas',
+  },
+  {
+    tipo: 'foto',
+    titulo: 'Restauração',
+    categoria: 'Restauração',
+    src: img('restauracao-antes-depois.webp'),
+    alt: 'Antes e depois de restauração de dente com cárie',
+  },
+  {
+    tipo: 'foto',
+    titulo: 'Reconstrução em resina com núcleo',
+    categoria: 'Restauração',
+    src: img('reconstrucao-resina-nucleo.webp'),
+    alt: 'Antes e depois de reconstrução de dente em resina com núcleo',
+  },
+  {
+    tipo: 'foto',
+    titulo: 'Limpeza completa',
+    categoria: 'Limpeza',
+    src: img('limpeza-antes-depois.webp'),
+    alt: 'Antes e depois de limpeza completa com remoção de tártaro',
   },
 ]
 
