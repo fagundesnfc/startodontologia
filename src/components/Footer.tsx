@@ -12,7 +12,7 @@ export default function Footer() {
           <p className="mt-4 text-sm leading-relaxed">
             {clinica.responsavel}
             <br />
-            {clinica.profissao} — {clinica.cro}
+            Fundadora · {clinica.profissao} — {clinica.cro}
           </p>
           <div className="mt-5 flex gap-3">
             <a
@@ -97,7 +97,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10">
         <p className="container-site py-6 text-center text-xs text-white/70">
-          © {ano} {clinica.nome} · {clinica.responsavel} — {clinica.cro}
+          © {ano} {clinica.nome} · {clinica.responsavel}, fundadora — {clinica.cro}
         </p>
       </div>
     </footer>
