@@ -59,18 +59,18 @@ export type Horario = {
 }
 
 export const horarios: Horario[] = [
-  { dia: 1, nome: 'Segunda-feira', abre: '08:00', fecha: '19:00' },
-  { dia: 2, nome: 'Terça-feira', abre: '08:00', fecha: '19:00' },
-  { dia: 3, nome: 'Quarta-feira', abre: '08:00', fecha: '19:00' },
-  { dia: 4, nome: 'Quinta-feira', abre: '08:00', fecha: '19:00' },
-  { dia: 5, nome: 'Sexta-feira', abre: '08:00', fecha: '19:00' },
-  { dia: 6, nome: 'Sábado', abre: '08:00', fecha: '15:00' },
+  { dia: 1, nome: 'Segunda-feira', abre: '08:15', fecha: '18:30' },
+  { dia: 2, nome: 'Terça-feira', abre: '08:15', fecha: '18:30' },
+  { dia: 3, nome: 'Quarta-feira', abre: '08:15', fecha: '18:30' },
+  { dia: 4, nome: 'Quinta-feira', abre: '08:15', fecha: '18:30' },
+  { dia: 5, nome: 'Sexta-feira', abre: '08:15', fecha: '18:30' },
+  { dia: 6, nome: 'Sábado', abre: '08:15', fecha: '14:30' },
   { dia: 0, nome: 'Domingo', abre: null, fecha: null },
 ]
 
 export const horariosResumo = [
-  { dias: 'Segunda a sexta', horas: '08:00 – 19:00' },
-  { dias: 'Sábado', horas: '08:00 – 15:00' },
+  { dias: 'Segunda a sexta', horas: '08:15 – 18:30' },
+  { dias: 'Sábado', horas: '08:15 – 14:30' },
   { dias: 'Domingo', horas: 'Fechado' },
 ]
 
@@ -79,7 +79,7 @@ export const menu = [
   { href: '#sobre', label: 'Sobre' },
   { href: '#tratamentos', label: 'Tratamentos' },
   { href: '#resultados', label: 'Resultados' },
-  { href: '#odontopediatria', label: 'Odontopediatria' },
+  { href: '#odontopediatria', label: 'Crianças' },
   { href: '#contato', label: 'Contato' },
 ]
 
@@ -106,7 +106,7 @@ export const tratamentos: Tratamento[] = [
   {
     nome: 'Clareamento de consultório',
     descricao:
-      'Dentes mais brancos em poucas sessões, com gel profissional aplicado e acompanhado pela dentista.',
+      'Dentes mais brancos em poucas sessões, com gel profissional aplicado e acompanhado pela equipe.',
     icone: 'sparkle',
     imagem: {
       src: img('clareamento-consultorio-antes-depois.jpg'),
@@ -132,6 +132,28 @@ export const tratamentos: Tratamento[] = [
       src: img('protese-fixa-antes-depois.webp'),
       alt: 'Antes e depois de prótese fixa',
     },
+  },
+]
+
+/**
+ * Lista completa de tratamentos oferecidos pela equipe da clínica
+ * (exibida abaixo dos cards em destaque na seção Tratamentos).
+ */
+export const servicos: { nome: string; detalhe?: string }[] = [
+  { nome: 'Clareamento de consultório e caseiro' },
+  { nome: 'Próteses' },
+  { nome: 'Restaurações' },
+  { nome: 'Tratamento de canal' },
+  { nome: 'Implantes' },
+  { nome: 'Protocolos' },
+  { nome: 'Cirurgias' },
+  { nome: 'Aparelhos ortodônticos' },
+  { nome: 'Alinhadores invisíveis' },
+  { nome: 'Aparelhos removíveis e ortopédicos' },
+  { nome: 'Harmonização facial' },
+  {
+    nome: 'Placas miorrelaxantes para bruxismo',
+    detalhe: 'Podem ajudar a proteger os dentes e relaxar a musculatura facial, conforme avaliação profissional.',
   },
 ]
 
@@ -289,7 +311,7 @@ export const depoimentos = [
   },
   {
     nome: 'Responsável por paciente infantil',
-    tratamento: 'Odontopediatria',
+    tratamento: 'Atendimento infantil',
     texto:
       'Meu filho adorou escolher o tema do aparelho e agora vai ao dentista sem medo. Muito obrigada!',
   },

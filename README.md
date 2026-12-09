@@ -22,7 +22,7 @@ npm run preview    # testa a versão final localmente
 | Horários (tabela e "Aberto agora") | `src/data/clinica.ts` (`horarios` e `horariosResumo`) |
 | Tratamentos | `src/data/clinica.ts` (`tratamentos`) |
 | Galeria de antes e depois | `src/data/clinica.ts` (`resultados`) |
-| Fotos da odontopediatria | `src/data/clinica.ts` (`aparelhosInfantis`) |
+| Fotos do atendimento infantil | `src/data/clinica.ts` (`aparelhosInfantis`) |
 | Depoimentos | `src/data/clinica.ts` (`depoimentos`) |
 | Imagens | `public/images/` |
 | Logo / favicon | `public/logo.svg`, `public/favicon.svg`, `src/components/Logo.tsx` |

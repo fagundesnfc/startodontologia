@@ -1,5 +1,5 @@
-import { clinica, tratamentos } from '../data/clinica'
-import { IconeDeTratamento, IconeWhatsApp } from './Icones'
+import { clinica, servicos, tratamentos } from '../data/clinica'
+import { IconeCheck, IconeDeTratamento, IconeWhatsApp } from './Icones'
 import Imagem from './Imagem'
 import Reveal from './Reveal'
 
@@ -11,8 +11,8 @@ export default function Tratamentos() {
           <span className="eyebrow">Tratamentos</span>
           <h2 className="titulo">Cuidado completo para o seu sorriso</h2>
           <p className="mt-4 text-grafite-700">
-            Do clareamento à reabilitação com próteses, cada tratamento é planejado depois de uma avaliação
-            cuidadosa e explicado de forma simples.
+            Nossa equipe de dentistas planeja cada tratamento depois de uma avaliação cuidadosa e explica
+            tudo de forma simples. Conheça alguns destaques e a lista completa de serviços da clínica.
           </p>
         </Reveal>
 
@@ -40,6 +40,21 @@ export default function Tratamentos() {
             </Reveal>
           ))}
         </ul>
+
+        <Reveal className="card mt-12 p-6 sm:p-8">
+          <h3 className="font-display text-xl font-semibold">Tratamentos oferecidos pela clínica</h3>
+          <ul className="mt-6 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {servicos.map((s) => (
+              <li key={s.nome} className={`flex gap-3 ${s.detalhe ? 'sm:col-span-2 lg:col-span-3' : ''}`}>
+                <IconeCheck className="mt-0.5 h-5 w-5 shrink-0 text-petroleo" />
+                <span>
+                  <span className="font-medium text-grafite">{s.nome}</span>
+                  {s.detalhe && <span className="mt-0.5 block text-sm text-grafite-700">{s.detalhe}</span>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
 
         <div className="mt-12 text-center">
           <a href={clinica.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-whatsapp">
