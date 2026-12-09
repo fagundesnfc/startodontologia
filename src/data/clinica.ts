@@ -45,6 +45,7 @@ export const clinica = {
     'https://search.google.com/local/writereview?placeid=ChIJx8zn6XZlzpQR_sDPMmBwm9U',
 
   pix: '4981569100170',
+  formasPagamento: ['Pix', 'Crédito', 'Débito', 'Dinheiro'],
 } as const
 
 /**
@@ -59,18 +60,18 @@ export type Horario = {
 }
 
 export const horarios: Horario[] = [
-  { dia: 1, nome: 'Segunda-feira', abre: '08:15', fecha: '18:30' },
-  { dia: 2, nome: 'Terça-feira', abre: '08:15', fecha: '18:30' },
-  { dia: 3, nome: 'Quarta-feira', abre: '08:15', fecha: '18:30' },
-  { dia: 4, nome: 'Quinta-feira', abre: '08:15', fecha: '18:30' },
-  { dia: 5, nome: 'Sexta-feira', abre: '08:15', fecha: '18:30' },
-  { dia: 6, nome: 'Sábado', abre: '08:15', fecha: '14:30' },
+  { dia: 1, nome: 'Segunda-feira', abre: '08:30', fecha: '18:30' },
+  { dia: 2, nome: 'Terça-feira', abre: '08:30', fecha: '18:30' },
+  { dia: 3, nome: 'Quarta-feira', abre: '08:30', fecha: '18:30' },
+  { dia: 4, nome: 'Quinta-feira', abre: '08:30', fecha: '18:30' },
+  { dia: 5, nome: 'Sexta-feira', abre: '08:30', fecha: '18:30' },
+  { dia: 6, nome: 'Sábado', abre: '08:30', fecha: '14:30' },
   { dia: 0, nome: 'Domingo', abre: null, fecha: null },
 ]
 
 export const horariosResumo = [
-  { dias: 'Segunda a sexta', horas: '08:15 – 18:30' },
-  { dias: 'Sábado', horas: '08:15 – 14:30' },
+  { dias: 'Segunda a sexta', horas: '08:30 – 18:30' },
+  { dias: 'Sábado', horas: '08:30 – 14:30' },
   { dias: 'Domingo', horas: 'Fechado' },
 ]
 
@@ -139,18 +140,59 @@ export const tratamentos: Tratamento[] = [
  * Lista completa de tratamentos oferecidos pela equipe da clínica
  * (exibida abaixo dos cards em destaque na seção Tratamentos).
  */
-export const servicos: { nome: string; detalhe?: string }[] = [
-  { nome: 'Clareamento de consultório e caseiro' },
-  { nome: 'Próteses' },
-  { nome: 'Restaurações' },
-  { nome: 'Tratamento de canal' },
-  { nome: 'Implantes' },
-  { nome: 'Protocolos' },
-  { nome: 'Cirurgias' },
-  { nome: 'Aparelhos ortodônticos' },
-  { nome: 'Alinhadores invisíveis' },
-  { nome: 'Aparelhos removíveis e ortopédicos' },
-  { nome: 'Harmonização facial' },
+export const servicos: { nome: string; detalhe: string }[] = [
+  {
+    nome: 'Clareamento de consultório e caseiro',
+    detalhe: 'Deixa os dentes mais brancos, com sessões na clínica ou com moldeira personalizada para usar em casa.',
+  },
+  {
+    nome: 'Limpeza completa',
+    detalhe: 'Remove tártaro e manchas, ajuda a prevenir problemas na gengiva e deixa o hálito mais fresco.',
+  },
+  {
+    nome: 'Próteses',
+    detalhe: 'Substituem dentes perdidos ou muito desgastados, devolvendo a mastigação e a estética do sorriso.',
+  },
+  {
+    nome: 'Restaurações',
+    detalhe: 'Tratam cáries e pequenas fraturas, recuperando a forma e a cor natural do dente.',
+  },
+  {
+    nome: 'Tratamento de canal',
+    detalhe: 'Trata a parte interna do dente quando está inflamada ou infeccionada, aliviando a dor e evitando a perda do dente.',
+  },
+  {
+    nome: 'Implantes',
+    detalhe: 'Pinos fixados no osso que substituem a raiz do dente perdido e servem de base para um novo dente.',
+  },
+  {
+    nome: 'Protocolos',
+    detalhe: 'Prótese fixa apoiada em implantes que repõe todos os dentes de uma arcada, com mais firmeza e conforto.',
+  },
+  {
+    nome: 'Cirurgias',
+    detalhe: 'Procedimentos como extrações, inclusive de dentes do siso, feitos com planejamento e segurança.',
+  },
+  {
+    nome: 'Aparelhos ortodônticos',
+    detalhe: 'Corrigem a posição dos dentes e a mordida, alinhando o sorriso de forma gradual.',
+  },
+  {
+    nome: 'Alinhadores invisíveis',
+    detalhe: 'Placas transparentes e removíveis que alinham os dentes de forma discreta.',
+  },
+  {
+    nome: 'Aparelhos removíveis',
+    detalhe: 'Podem ser colocados e retirados pelo paciente e ajudam a corrigir pequenos desalinhamentos ou a manter o resultado do tratamento.',
+  },
+  {
+    nome: 'Aparelhos ortopédicos',
+    detalhe: 'Indicados principalmente para crianças, orientam o crescimento da arcada e dos ossos da face.',
+  },
+  {
+    nome: 'Harmonização facial',
+    detalhe: 'Procedimentos estéticos que valorizam os traços do rosto e trazem mais equilíbrio à face.',
+  },
   {
     nome: 'Placas miorrelaxantes para bruxismo',
     detalhe: 'Podem ajudar a proteger os dentes e relaxar a musculatura facial, conforme avaliação profissional.',

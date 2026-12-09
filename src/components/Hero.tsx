@@ -1,5 +1,6 @@
 import { clinica, img } from '../data/clinica'
 import { IconeEstrela, IconeLocal, IconeWhatsApp } from './Icones'
+import AcessoRapido from './AcessoRapido'
 import Imagem from './Imagem'
 
 export default function Hero() {
@@ -16,7 +17,7 @@ export default function Hero() {
             Guaianazes · São Paulo – SP
           </p>
           <h1 className="text-4xl font-semibold leading-[1.1] text-grafite sm:text-5xl lg:text-6xl">
-            Seu sorriso <span className="text-petroleo">começa aqui</span>.
+            O sorriso dos seus sonhos <span className="text-petroleo">começa aqui</span>.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-grafite-700">
             Atendimento personalizado, humanizado e acolhedor em Guaianazes. Nossa equipe de dentistas
@@ -31,7 +32,8 @@ export default function Hero() {
               Ver resultados
             </a>
           </div>
-          <dl className="mt-10 grid max-w-md grid-cols-3 gap-4 text-sm">
+          <AcessoRapido />
+          <dl className="mt-8 grid max-w-md grid-cols-3 gap-4 text-sm">
             <div>
               <dt className="text-grafite-500">Avaliação</dt>
               <dd className="font-display font-semibold">Personalizada</dd>
@@ -42,7 +44,7 @@ export default function Hero() {
             </div>
             <div>
               <dt className="text-grafite-500">Pagamento</dt>
-              <dd className="font-display font-semibold">Pix</dd>
+              <dd className="font-display font-semibold">Pix e cartões</dd>
             </div>
           </dl>
         </div>

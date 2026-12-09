@@ -3,7 +3,7 @@ import { clinica } from '../data/clinica'
 import { IconeCheck, IconeCopiar, IconePix } from './Icones'
 import Reveal from './Reveal'
 
-async function copiar(texto: string) {
+export async function copiar(texto: string) {
   try {
     await navigator.clipboard.writeText(texto)
     return true
@@ -42,9 +42,13 @@ export default function Pagamento() {
             </span>
             <div>
               <h2 className="font-display text-xl font-semibold">Formas de pagamento</h2>
-              <p className="mt-1 text-sm text-grafite-700">
-                Aceitamos Pix. Consulte outras condições pelo WhatsApp.
-              </p>
+              <ul className="mt-2 flex flex-wrap gap-2" aria-label="Formas de pagamento aceitas">
+                {clinica.formasPagamento.map((f) => (
+                  <li key={f} className="rounded-full bg-petroleo-light px-3 py-1 text-sm font-medium text-petroleo-dark">
+                    {f}
+                  </li>
+                ))}
+              </ul>
               <p className="mt-3 text-sm">
                 <span className="text-grafite-500">Chave Pix: </span>
                 <code className="rounded-lg bg-offwhite px-2 py-1 font-sans font-semibold tracking-wide">{clinica.pix}</code>

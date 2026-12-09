@@ -43,13 +43,13 @@ export default function Tratamentos() {
 
         <Reveal className="card mt-12 p-6 sm:p-8">
           <h3 className="font-display text-xl font-semibold">Tratamentos oferecidos pela clínica</h3>
-          <ul className="mt-6 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-6 grid gap-x-8 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
             {servicos.map((s) => (
-              <li key={s.nome} className={`flex gap-3 ${s.detalhe ? 'sm:col-span-2 lg:col-span-3' : ''}`}>
+              <li key={s.nome} className="flex gap-3">
                 <IconeCheck className="mt-0.5 h-5 w-5 shrink-0 text-petroleo" />
                 <span>
                   <span className="font-medium text-grafite">{s.nome}</span>
-                  {s.detalhe && <span className="mt-0.5 block text-sm text-grafite-700">{s.detalhe}</span>}
+                  <span className="mt-0.5 block text-sm leading-relaxed text-grafite-700">{s.detalhe}</span>
                 </span>
               </li>
             ))}
