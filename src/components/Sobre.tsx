@@ -11,13 +11,13 @@ export default function Sobre() {
       <div className="container-site grid items-center gap-12 lg:grid-cols-2">
         <Reveal className="relative mx-auto w-full max-w-sm">
           <div aria-hidden className="absolute -left-4 -top-4 h-full w-full rounded-[2rem] bg-petroleo-light" />
-          {/* Foto em public/images/dra-debora.jpg (800x1000, vertical 4:5) */}
+          {/* Foto em public/images/dra-debora.jpg (1022x1600) */}
           <Imagem
             src={img('dra-debora.jpg')}
-            alt="Dra. Débora Santos, cirurgiã-dentista e fundadora da Start Clínica Odontológica, sorrindo com o uniforme rosa da clínica"
-            width={800}
-            height={1000}
-            className="relative aspect-[4/5] w-full rounded-[2rem] object-cover object-center shadow-soft"
+            alt="Dra. Débora Santos, cirurgiã-dentista e fundadora da Start Clínica Odontológica, sorrindo com o uniforme rosa da clínica e segurando um alinhador transparente"
+            width={1022}
+            height={1600}
+            className="relative aspect-[1022/1600] w-full rounded-[2rem] object-cover object-center shadow-soft"
           />
         </Reveal>
 
