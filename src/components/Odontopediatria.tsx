@@ -18,14 +18,14 @@ export default function Odontopediatria() {
       <div className="container-site relative">
         <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
           <Reveal>
-            <span className="eyebrow">Odontopediatria</span>
+            <span className="eyebrow">Atendimento infantil</span>
             <h2 className="titulo">
               Aparelho com o tema que a criança <span className="text-petroleo">mais gosta</span>
             </h2>
             <p className="mt-4 leading-relaxed text-grafite-700">
-              Aqui o atendimento infantil é pensado para deixar a criança à vontade. Os aparelhos ortopédicos
-              são personalizados: ela escolhe o tema, participa do tratamento e cria uma relação positiva com o
-              dentista desde cedo.
+              Nossa equipe tem facilidade e experiência no atendimento de crianças, com uma consulta pensada
+              para deixá-las à vontade. Os aparelhos ortopédicos são personalizados: a criança escolhe o tema,
+              participa do tratamento e cria uma relação positiva com o dentista desde cedo.
             </p>
             <ul className="mt-8 space-y-4">
               {destaques.map((d) => (

@@ -19,8 +19,8 @@ export default function Hero() {
             Seu sorriso <span className="text-petroleo">começa aqui</span>.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-grafite-700">
-            Atendimento humanizado com a {clinica.responsavel}: estética, próteses, restaurações e
-            odontopediatria em um ambiente acolhedor, pertinho de você em Guaianazes.
+            Atendimento personalizado, humanizado e acolhedor em Guaianazes. Nossa equipe de dentistas
+            cuida de estética, próteses, implantes, ortodontia e muito mais, para adultos e crianças.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href={clinica.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-whatsapp !px-7 !py-4">
@@ -38,7 +38,7 @@ export default function Hero() {
             </div>
             <div>
               <dt className="text-grafite-500">Sábados</dt>
-              <dd className="font-display font-semibold">até 15h</dd>
+              <dd className="font-display font-semibold">até 14h30</dd>
             </div>
             <div>
               <dt className="text-grafite-500">Pagamento</dt>
